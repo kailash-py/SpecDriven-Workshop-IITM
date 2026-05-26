@@ -1,83 +1,106 @@
-# ✨ Premium Age Calculator Suite ✨
+# 🤖 Age Calculator App — OpenSpec SDD Version
 
-A highly precise, elegant, and feature-rich Python command-line application to perform various age calculations and conversions. Built using pure Python standard library modules (`datetime`, `sys`), this application operates smoothly on any machine with Python 3 installed.
+This branch contains the **Spec-Driven Development (SDD)** implementation of the Age Calculator application using **OpenSpec**.  
+The project demonstrates how AI-assisted specification workflows can be used to design and generate application structure and implementation.
 
 ---
 
 ## 🚀 Features
 
-The **Premium Age Calculator Suite** provides three core modules designed to handle all aspects of age-related computations with high precision:
-
-### 1. 📅 Precise Age & Birthday Countdown
-* **How it works:** Input your year, month, and day of birth.
-* **Output:**
-  * **Precise Age:** Calculates your exact age in **Years, Months, and Days** (correctly handling borrowing and leap years).
-  * **Total Days Lived:** Displays the cumulative days since your birth.
-  * **Birthday Countdown:** Tells you exactly how many days remain until your next birthday and the weekday it falls on.
-  * **Special Celebration:** Displays a festive visual greeting if it's your birthday!
-
-### 2. ⚡ Age breakdown / Time Converter
-* **How it works:** Input your current age in years.
-* **Output:** Translates your age into multiple time metrics:
-  * Months
-  * Weeks (averaging leap years)
-  * Days (averaging leap years)
-  * Hours
-  * Minutes
-  * Seconds
-
-### 3. 🔮 Birth Year Estimator
-* **How it works:** Enter your age and specify whether you have already celebrated your birthday this year.
-* **Output:** Displays your exact calculated birth year.
+- User inputs **Date of Birth (DOB)**
+- Application calculates **exact age**
+- Python-based implementation
+- OpenSpec workflow integration
+- AI-assisted development process
 
 ---
 
-## 🛠️ Requirements & Installation
+## 🛠️ Technologies Used
 
-This application requires only standard **Python 3.x** and uses no external dependencies, ensuring compatibility and secure execution on all platforms.
-
-1. Ensure Python 3 is installed:
-   ```bash
-   python --version
-   ```
-
-2. Clone this repository or navigate to the source directory:
-   ```bash
-   cd SpecDriven-Workshop-IITM
-   ```
+| Technology | Purpose |
+|------------|---------|
+| 🐍 Python | Core application logic |
+| OpenSpec | Spec-driven workflow |
+| VS Code | Development environment |
+| Git & GitHub | Version control |
 
 ---
 
-## 💻 How to Run
+## 📂 Files & Folders
 
-Launch the interactive CLI menu by running:
+```
+age-calculator/
+├── app.py
+├── README.md
+├── .gitignore
+├── .agent/
+└── openspec/
+```
 
+---
+
+## ⚙️ OpenSpec Workflow Used
+
+The following workflow was used during development:
+
+**Step 1 — Initialize OpenSpec**
+```bash
+openspec init
+```
+
+**Step 2 — Generate Proposal**
+```
+/opsx:propose "Create a simple Python age calculator app where user enters date of birth and the app calculates exact age"
+```
+
+**Step 3 — Apply Generated Specification**
+```
+/opsx:apply
+```
+
+---
+
+## ▶️ Running the Application
+
+**Step 1:** Open your terminal and navigate to the project folder.
+
+**Step 2:** Run the application:
 ```bash
 python app.py
 ```
 
-### 🎮 Interface Preview
+---
 
-```text
-============================================================
-║              ✨ PREMIUM AGE CALCULATOR SUITE ✨            ║
-============================================================
- 1. Calculate exact age from Birth Date
- 2. Convert current Age into months, days, seconds
- 3. Calculate birth year from current Age
- 4. Exit
-------------------------------------------------------------
-👉 Select an option (1-4): 
+## 💻 Example Output
+
+```
+Age Calculator
+Enter your DOB (YYYY-MM-DD): 2004-01-15
+Your age is 21 years
 ```
 
 ---
 
-## 🛡️ Error Handling & Robustness
-* **Leap Year Intelligence:** Prevents invalid date inputs (e.g., entering `29` for February on non-leap years).
-* **Future Date Blocker:** Rejects date entries that exist in the future relative to the current local system date.
-* **Safe CLI Input Loop:** Protects against application crashes by catching empty inputs or non-numeric characters and prompting the user gently to correct their inputs.
-* **Graceful Exit:** Supports menu option `4` or Standard interrupt signals (`Ctrl+C`) to exit cleanly without dumping stack traces.
+## 🧠 About Spec-Driven Development
+
+**Spec-Driven Development (SDD)** focuses on generating structured implementation plans *before* directly writing code.
+
+OpenSpec helps automate:
+
+- 📋 Requirement planning
+- ✅ Task generation
+- 🔄 Structured implementation workflows
 
 ---
 
-*Crafted as a sleek and functional utility for Python enthusiasts.*
+## 🎯 Purpose
+
+This branch demonstrates the implementation of the same application using an **AI-assisted Spec-Driven Development** workflow.
+
+It is intended for comparison with the manually coded implementation available in the **`vibe_coded_submission`** branch.
+
+---
+
+## 👨‍💻 Author
+
+**Kailash Kumar Hedaoo**
